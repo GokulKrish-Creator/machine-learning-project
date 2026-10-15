@@ -1,0 +1,4 @@
+# Interview summary
+I developed a Streamlit application that accepts historical sales data and compares multiple regression algorithms. It aggregates sales monthly, creates lag and rolling-average features, and uses a chronological holdout to evaluate models on later periods. It compares a previous-month baseline with Linear Regression, Random Forest, Extra Trees, Gradient Boosting, HistGradientBoosting and XGBoost when available. It reports MAE and RMSE, selects the lowest-MAE model for that holdout, visualizes actual versus predicted test-period sales, and exports results.
+
+Key concepts: regression predicts numeric values; MAE is average absolute error; RMSE penalizes large errors more strongly; chronological validation better reflects forecasting than random splitting; the winning model is not guaranteed to remain best on future data. Current app evaluates historical test data and does not yet produce true future-month forecasts.
